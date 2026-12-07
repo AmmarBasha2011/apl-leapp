@@ -1,0 +1,20 @@
+{
+  "name": "leapp",
+  "package": "leapp",
+  "version": "1.0.0",
+  "title": "مكتبة leapp — مكتبة leapp للغة APL للغة APL",
+  "description": "مكتبة leapp للغة APL. كلمات عربية للغة APL تلف حزمة leapp.",
+  "entry": "leapp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "leapp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "leapp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-leapp"
+}
