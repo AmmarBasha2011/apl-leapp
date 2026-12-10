@@ -3,7 +3,7 @@
  "package": "leapp",
  "version": "1.0.0",
  "title": "مكتبة leapp للغة APL",
- "description": "مكتبة leapp للغة APL. كلمات عربية للغة APL تلف حزمة leapp.",
+ "description": "تتبّع المخرجات في خطوط السياسات بأسماء عربية: حفظ المخزن واستعادته.",
  "entry": "leapp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
